@@ -934,3 +934,52 @@ th {
 .dfp-pink {
   color: #FF66B2;
 }
+
+/* 首页说明（build.js 生成 build/index.html 时插入的 #mod-notice）
+   header 是右对齐、540px 居中，这里对齐同一列宽，做成一枚左侧有色的说明框。 */
+#mod-notice {
+  max-width: 540px;
+  margin: 0.8em auto 0.2em;
+  padding: 0.7em 1em 0.75em;
+  font-size: 0.76em;
+  line-height: 1.55;
+  text-align: left;
+  color: var(--text-color);
+  background-color: var(--content-bg-color);
+  border-left: 3px solid #FF66B2;
+  box-shadow: 2px 2px 12px rgba(0, 0, 0, 0.2);
+}
+
+#mod-notice p {
+  margin: 0 0 0.45em 0;
+}
+
+#mod-notice p:last-child {
+  margin-bottom: 0;
+}
+
+#mod-notice b {
+  font-weight: 600;
+}
+
+#mod-notice {
+  position: relative;
+}
+
+#mod-notice-close {
+  position: absolute;
+  top: 0.15em;
+  right: 0.3em;
+  padding: 0 0.25em;
+  font-size: 1.1em;
+  line-height: 1;
+  color: inherit;
+  background: none;
+  border: none;
+  opacity: 0.5;
+  cursor: pointer;
+}
+
+#mod-notice-close:hover {
+  opacity: 1;
+}
