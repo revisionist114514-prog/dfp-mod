@@ -3,6 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="robots" content="noindex, nofollow, noarchive, noimageindex">
+    <meta name="referrer" content="no-referrer">
     <meta prefix="ifiction: http://babel.ifarchive.org/protocol/iFiction/"
         property="ifiction:ifid" content="7FCDF039-2B77-4179-B795-CBAFA65253AA">
     <title>社民党模拟器：架空历史</title>
@@ -328,7 +330,30 @@
                     <a onclick="window.showOptions();" href="#">选项</a>
                 </div>
             </header>
-            <div id="tools_wrapper">
+                                          <!-- mod-notice:start（由 build.js 生成，改文案请改 build.js） -->
+      <div id="mod-notice">
+        <button id="mod-notice-close" type="button" title="收起这条说明">×</button>
+        <p><b>关于本版 · 三次创作</b>　原作《Social Democracy: An Alternate History》由 <b>Autumn Chen</b> 制作；在此基础上 <b>originn0</b> 制作了模组《Dynamic Social Democracy》（<a href="https://originn0.github.io/dynamic_social_democracy/" target="_blank" rel="noopener">原站</a>）；中文翻译由 <b>Kevin</b> 完成。本版是第三次创作：在中文版之上加入了虚构政党「德国进步民主党（DFP）」及其事件链。</p>
+        <p><b>内容提示</b>　本版含有大量 <b>OOC</b>（脱离原设定）情节，以及<b>不符合史实、也不符合常理的政党设定</b>——凭空出现的进步民主党、两党联合竞选、按得票算术合并名单之类。请当作架空游戏看待，不要当作历史读物或政治主张。</p>
+        <p><b>版权与免责</b>　本版免费发布、不作商业用途；与 Autumn Chen、originn0、Kevin 均无隶属关系，也未获得其授权或背书。沿用自原作与原 mod 的美术、音乐与文本，权利归各自作者所有。若权利人认为有不妥，请联系我，我会立即修改或下线。</p>
+      </div>
+      <script>
+        // 说明只在开局页有用，玩家点一下就能收起来，别占着正文的高度
+        document.getElementById('mod-notice-close').onclick = function () {
+          document.getElementById('mod-notice').style.display = 'none';
+        };
+      </script>
+      <!-- mod-notice:end -->
+
+
+
+
+
+
+
+
+
+<div id="tools_wrapper">
                 <div id='stats_sidebar' class='tools left'>
                     <div class="tab_container">
                         <button class="tab_button" id="emergency_tab" onclick="window.changeTab('status.emergency', 'emergency_tab');" style="display: none;">紧急状态</button>
